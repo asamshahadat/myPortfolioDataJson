@@ -1,5 +1,329 @@
 [
     {
+        "id": 116,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/walocortes/1.png"
+        ],
+        "title": "Eduardo Cortes Meldal",
+        "description": "A Norwegian-language website for a wedding photographer in Oslo, with featured weddings, packages, reviews and a booking form. A front-end concept with an elegant, editorial look.",
+        "category": "frontend",
+        "industry": "Creative & Media",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/walocortes/"
+    },
+    {
+        "id": 115,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/vertexa-ortho/1.png"
+        ],
+        "title": "Vertexa Ortho",
+        "description": "A one-page website for a spine and orthopedic medical device company, with featured products, a full product portfolio and upcoming events. A front-end concept with a clean, clinical glass-style design.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/vertexa-ortho/"
+    },
+    {
+        "id": 114,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/urban-water-systems/1.png"
+        ],
+        "title": "Urban Water Systems Research",
+        "description": "A one-page website for a university research group developing smart pipeline monitoring and leak detection for urban water systems. A front-end concept presenting research programmes, facilities and news.",
+        "category": "frontend",
+        "industry": "Industry & Energy",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/urban-water-systems/"
+    },
+    {
+        "id": 113,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/stitchline/1.png"
+        ],
+        "title": "Stitchline",
+        "description": "A Dutch-language website for a clothing print and embroidery shop, with products, past work and an online clothing designer for quotes. A front-end concept with a bold, high-contrast design.",
+        "category": "frontend",
+        "industry": "Local Services",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/stitchline/"
+    },
+    {
+        "id": 112,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/smartloans/1.png"
+        ],
+        "title": "Smartloans",
+        "description": "A one-page website for a Gold Coast mortgage and finance broker, with a loan finder, repayment calculator, reviews and FAQ. A front-end concept built to turn visitors into enquiries.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/smartloans/"
+    },
+    {
+        "id": 111,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/sethmax/1.png"
+        ],
+        "title": "Seth Max RD",
+        "description": "A website for a registered dietitian sharing high-protein meal prep recipes, coaching and a free guide. A front-end concept for a personal brand with recipe pages and a warm, food-first look.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/sethmax/"
+    },
+    {
+        "id": 110,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/rr-fisher/1.png"
+        ],
+        "title": "RR Fisher",
+        "description": "A multi-page website for a power transmission and conveyor products supplier in New Zealand and Australia, with product categories, brands, industries and branches. A front-end concept built for easy product discovery.",
+        "category": "frontend",
+        "industry": "Industry & Energy",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/rr-fisher/"
+    },
+    {
+        "id": 109,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/rbta/1.png"
+        ],
+        "title": "Rohan Bopanna Tennis Academy",
+        "description": "A one-page website for a professional tennis academy in Bengaluru, with player pathways, coaching team, facilities, results and trial booking. A front-end concept with a bold, sporty design.",
+        "category": "frontend",
+        "industry": "Education & Coaching",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/rbta/"
+    },
+    {
+        "id": 108,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/perfect-circle/1.png"
+        ],
+        "title": "Perfect Circle",
+        "description": "A multi-page website for an infrastructure and built environment consultancy working with public sector clients through SCAPE frameworks. A front-end concept with sectors, projects, insights and a clear procurement path.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/perfect-circle/"
+    },
+    {
+        "id": 107,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/patient-resources/1.png"
+        ],
+        "title": "Complete Care Patient Resources",
+        "description": "A patient education hub for an orthopedic care provider, with procedure information, discharge and brace instructions, and a searchable instruction library. A front-end concept focused on clear, easy-to-find guidance.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/patient-resources/"
+    },
+    {
+        "id": 106,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/oliz/1.png"
+        ],
+        "title": "Oliz / Koko-Nora",
+        "description": "A Danish-language webshop for sensory aids and weighted products for children, adults and institutions, with categories, product videos and reviews. A front-end e-commerce concept with a warm, Scandinavian look.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/oliz/"
+    },
+    {
+        "id": 105,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/noor-nest-store/1.png"
+        ],
+        "title": "Noor Nest",
+        "description": "An online store for Islamic toys that teach through play, with product categories, Eid gifts, a journal and product pages. A front-end e-commerce concept with a friendly, colourful design.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/noor-nest-store/"
+    },
+    {
+        "id": 104,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/maison-ocre/1.png"
+        ],
+        "title": "Maison Ocre",
+        "description": "A website for a handmade suede and leather shoe brand, with collections, the craft story, a lookbook and a newsletter. A front-end e-commerce concept with a refined, luxury feel.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/maison-ocre/"
+    },
+    {
+        "id": 103,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/lumea-skin/1.png"
+        ],
+        "title": "Lumea Skin",
+        "description": "A Serbian-language online store for a small skincare brand, with a product collection, ritual guide, cart and checkout. A front-end e-commerce concept with a calm, minimal design.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/lumea-skin/"
+    },
+    {
+        "id": 102,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/komodo-tour/1.png"
+        ],
+        "title": "Maika Komodo Tour",
+        "description": "A one-page website for a Komodo Island tour and liveaboard operator, with trips, diving, destinations, reviews and a trip planner form. A front-end travel concept built to drive enquiries.",
+        "category": "frontend",
+        "industry": "Travel & Hospitality",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/komodo-tour/"
+    },
+    {
+        "id": 101,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/jma/1.png"
+        ],
+        "title": "JMA Martial Arts",
+        "description": "A multi-page website for a martial arts school in Perth with programs for kids, teens and adults, two locations and free trial booking. A front-end concept with an energetic, high-contrast design.",
+        "category": "frontend",
+        "industry": "Education & Coaching",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/jma/"
+    },
+    {
+        "id": 100,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/itmodels/1.png"
+        ],
+        "title": "ITmodels",
+        "description": "A multi-page website for a California model agency representing Latin talent, with a model board, booking and an apply-to-join flow. A front-end concept with a bold, fashion-led layout.",
+        "category": "frontend",
+        "industry": "Creative & Media",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/itmodels/"
+    },
+    {
+        "id": 99,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/imaniq/1.png"
+        ],
+        "title": "Imaniq",
+        "description": "A large online store for faith-inspired toys, companions and gifts for Muslim families, with collections, product pages, a journal and checkout. A front-end e-commerce concept with a soft, playful design.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/imaniq/"
+    },
+    {
+        "id": 98,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/hearthside-kitchen/1.png"
+        ],
+        "title": "Hearthside",
+        "description": "A recipe and cooking techniques website with featured recipes, search, recipe pages and a publishing guide for the cook. A front-end concept for a chef-led food blog with a warm editorial feel.",
+        "category": "frontend",
+        "industry": "Creative & Media",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/hearthside-kitchen/"
+    },
+    {
+        "id": 97,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/harborview/1.png"
+        ],
+        "title": "Harborview Conference Center",
+        "description": "A multi-page website for a corporate conference venue in Honolulu, with room configurations, facilities, simple package pricing and an event enquiry form. A front-end concept built to help planners book quickly.",
+        "category": "frontend",
+        "industry": "Travel & Hospitality",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/harborview/"
+    },
+    {
+        "id": 96,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/europeanelegance/1.png"
+        ],
+        "title": "European Elegance",
+        "description": "A one-page website for a family-owned renovation firm building custom kitchens, bathrooms and apartments in New York and Connecticut. A front-end concept with a warm, old-world portfolio layout.",
+        "category": "frontend",
+        "industry": "Real Estate & Home",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/europeanelegance/"
+    },
+    {
+        "id": 95,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/econarc/1.png"
+        ],
+        "title": "Economic Architecture Advisory",
+        "description": "A one-page website for a strategic economic advisory practice in Riyadh, covering policy, institutional diagnostics and research. A front-end concept with a dark, sovereign-grade editorial design.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/econarc/"
+    },
+    {
+        "id": 94,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/consulting/1.png"
+        ],
+        "title": "Muster Consulting",
+        "description": "A German-language website for a management consultancy serving small and mid-sized companies, with services, a four-step process, FAQ and a free consultation form. A front-end concept with a clean, trustworthy layout.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/consulting/"
+    },
+    {
+        "id": 93,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/co-creative-healing/1.png"
+        ],
+        "title": "Co-Creative Healing",
+        "description": "A one-page website for an intuitive bodywork and healing practice in Ojai, California, with sessions, mentorship and a warm, personal story. A front-end concept with a calm, editorial look.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/co-creative-healing/"
+    },
+    {
+        "id": 92,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/ceg-ai-prospector/1.png"
+        ],
+        "title": "CEG Ai Prospector",
+        "description": "A one-page website for a commercial solar lead generation agency, with results, client logos, an ROI calculator and testimonials. A front-end concept built around bold stats and strong calls to action.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/ceg-ai-prospector/"
+    },
+    {
+        "id": 91,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/carmats/1.png"
+        ],
+        "title": "Matmade",
+        "description": "A one-page store for made-to-measure car mats, where visitors enter their registration, pick a material and trim colour, and see the price update live. A front-end product configurator concept with a short, clear ordering flow.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/carmats/"
+    },
+    {
+        "id": 90,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/autorepair/1.png"
+        ],
+        "title": "Northline Auto Care",
+        "description": "A multi-page website for an independent auto repair shop, with service pricing, monthly specials, a symptom checker and online booking. A front-end concept built to turn local searches into booked appointments.",
+        "category": "frontend",
+        "industry": "Local Services",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/autorepair/"
+    },
+    {
         "id": 89,
         "images": [
             "https://asamshahadat.github.io/myPortfolioDataJson/images/water-mitigation/1.png"
