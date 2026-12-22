@@ -1,5 +1,197 @@
 [
     {
+        "id": 132,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/toronto-brothers/1.png"
+        ],
+        "title": "Toronto Brothers Collective",
+        "description": "A one-page website for a Toronto luxury asset brokerage that buys, sells, consigns and sources fine watches and designer handbags for private clients. A front-end concept with a discreet, high-end look.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/toronto-brothers/"
+    },
+    {
+        "id": 131,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/soteria/1.png"
+        ],
+        "title": "Soteria Shielding Systems",
+        "description": "A one-page website for a defence technology company protecting critical infrastructure from physical attack and extreme conditions, developed with a university partner. A front-end concept with a serious, engineering-led design.",
+        "category": "frontend",
+        "industry": "Industry & Energy",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/soteria/"
+    },
+    {
+        "id": 130,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/slim-verwarmen/1.png"
+        ],
+        "title": "Slim Verwarmen",
+        "description": "A Dutch-language website for a heating and cooling installer offering heat pumps, air conditioning and central heating boilers, with savings and financing options. A front-end concept built to turn visitors into quote requests.",
+        "category": "frontend",
+        "industry": "Local Services",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/slim-verwarmen/"
+    },
+    {
+        "id": 129,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/ridgeview-accounting/1.png"
+        ],
+        "title": "Ridgeview Accounting & Advisory",
+        "description": "A one-page website for an Edmonton CPA firm offering accounting, tax and business advisory for growing businesses and families in Canada and the U.S. A front-end concept with a clean, trustworthy layout.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/ridgeview-accounting/"
+    },
+    {
+        "id": 128,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/mif-group/1.png"
+        ],
+        "title": "MIF Group",
+        "description": "A one-page website for a UK company offering shopfitting, commercial project management and skilled labour supply for contractors and commercial clients. A front-end concept with a strong, practical trade style.",
+        "category": "frontend",
+        "industry": "Industry & Energy",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/mif-group/"
+    },
+    {
+        "id": 127,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/memorial/1.png"
+        ],
+        "title": "In Loving Memory",
+        "description": "A memorial website where family and friends can share memories, photographs, stories and letters about a loved one. A front-end concept with a gentle, respectful design.",
+        "category": "frontend",
+        "industry": "Creative & Media",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/memorial/"
+    },
+    {
+        "id": 126,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/lhme/1.png"
+        ],
+        "title": "Life Is Hard, Marriage Is Easy",
+        "description": "A one-page website for an award-winning Christian book on marriage, with the author's story, book details and where to buy. A front-end concept for an author and book launch.",
+        "category": "frontend",
+        "industry": "Creative & Media",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/lhme/"
+    },
+    {
+        "id": 125,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/larkmoor-clinic/1.png"
+        ],
+        "title": "Larkmoor Medical Wellness",
+        "description": "A one-page website for a physician-led wellness clinic in Boise, Idaho, covering pain care, aesthetics, hormone therapy, weight loss, peptides and IV therapy. A front-end concept with a calm, premium medical look.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/larkmoor-clinic/"
+    },
+    {
+        "id": 124,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/katsuda-yoga/1.png"
+        ],
+        "title": "Kat Suda Yoga",
+        "description": "A one-page website for a New York yoga teacher, with group classes, private sessions, mentorships, workshops and an overseas intensive. A front-end concept with a calm, personal style.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/katsuda-yoga/"
+    },
+    {
+        "id": 123,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/hockey/1.png"
+        ],
+        "title": "Northline Hockey",
+        "description": "An online store for hockey jerseys, training wear, sticks, skates and accessories, shipping across Germany and the EU. A front-end e-commerce concept with a bold, sporty design.",
+        "category": "frontend",
+        "industry": "E-commerce",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/hockey/"
+    },
+    {
+        "id": 122,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/globaladvisors/1.png"
+        ],
+        "title": "Global Advisors",
+        "description": "A one-page website for an intelligence-driven media consultancy working on media, strategy and influence for government, corporate and humanitarian clients. A front-end concept with a sharp, editorial design.",
+        "category": "frontend",
+        "industry": "Business & Professional",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/globaladvisors/"
+    },
+    {
+        "id": 121,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/folio/1.png"
+        ],
+        "title": "Ella Marr Photography",
+        "description": "A portfolio website for a fashion and editorial photographer, letting the images lead. A front-end concept with a minimal, gallery-style layout.",
+        "category": "frontend",
+        "industry": "Creative & Media",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/folio/"
+    },
+    {
+        "id": 120,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/chosenfamily/1.png"
+        ],
+        "title": "Chosen Family Services",
+        "description": "A one-page website for a parent-led autism support service in New Jersey, covering guardianship, IEP and transition planning, advocacy and community classes. A front-end concept with a warm, caring tone.",
+        "category": "frontend",
+        "industry": "Health & Wellness",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/chosenfamily/"
+    },
+    {
+        "id": 119,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/beatineon/1.png"
+        ],
+        "title": "BeatiNeon Lighting",
+        "description": "A one-page website for a factory-direct supplier of Christmas and decorative lighting for importers, distributors, installers and retailers in the USA and Canada. A front-end B2B concept built for trade enquiries.",
+        "category": "frontend",
+        "industry": "Industry & Energy",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/beatineon/"
+    },
+    {
+        "id": 118,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/barkandplay-abp/1.png"
+        ],
+        "title": "Anna's Bark & Play V2",
+        "description": "A second design direction for the small dog daycare and boarding website in Fairfax, Virginia. A front-end concept with a playful, friendly look.",
+        "category": "frontend",
+        "industry": "Local Services",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/barkandplay-abp/"
+    },
+    {
+        "id": 117,
+        "images": [
+            "https://asamshahadat.github.io/myPortfolioDataJson/images/barkandplay/1.png"
+        ],
+        "title": "Anna's Bark & Play",
+        "description": "A one-page website for a boutique daycare and boarding hotel just for small dogs in Fairfax, Virginia. A front-end concept with a playful, friendly look.",
+        "category": "frontend",
+        "industry": "Local Services",
+        "project_type": "Personal / Own Product Development",
+        "link": "https://html.codeviewport.com/barkandplay/"
+    },
+    {
         "id": 116,
         "images": [
             "https://asamshahadat.github.io/myPortfolioDataJson/images/walocortes/1.png"
