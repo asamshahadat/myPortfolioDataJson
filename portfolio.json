@@ -389,11 +389,11 @@
             "https://asamshahadat.github.io/myPortfolioDataJson/images/jma/1.png"
         ],
         "title": "JMA Martial Arts",
-        "description": "A multi-page website for a martial arts school in Perth with programs for kids, teens and adults, two locations and free trial booking. A front-end concept with an energetic, high-contrast design.",
-        "category": "frontend",
+        "description": "A multi-page website for a martial arts school in Perth with programs for kids, teens and adults, two locations and free trial booking. Built for the client in WordPress with Elementor.",
+        "category": "wordpress",
         "industry": "Education & Coaching",
-        "project_type": "Personal / Own Product Development",
-        "link": "https://html.codeviewport.com/jma/"
+        "project_type": "Freelance/Client Projects",
+        "link": "https://jmamartialarts.com/"
     },
     {
         "id": 100,
@@ -737,11 +737,11 @@
             "https://asamshahadat.github.io/myPortfolioDataJson/images/brooke-renae-redesign/1.png"
         ],
         "title": "BrookeRenae Photography",
-        "description": "A redesign for a wedding photographer in Perth and the South West of WA, with galleries, packages and story-driven content. A front-end redesign concept with a relaxed, editorial look.",
-        "category": "frontend",
+        "description": "A redesign for a wedding photographer in Perth and the South West of WA, with galleries, packages and story-driven content. Built for the client in WordPress with Elementor.",
+        "category": "wordpress",
         "industry": "Creative & Media",
-        "project_type": "Personal / Own Product Development",
-        "link": "https://html.codeviewport.com/brooke-renae-redesign/"
+        "project_type": "Freelance/Client Projects",
+        "link": "https://brookerenaephotography.au/"
     },
     {
         "id": 71,
@@ -929,11 +929,11 @@
             "https://asamshahadat.github.io/myPortfolioDataJson/images/fj-electrical-solar-site/1.png"
         ],
         "title": "FJ Electrical & Solar",
-        "description": "A website for an Australian family-run electrical and solar business, with service cards, a solar savings calculator, project gallery and quote form. A front-end website concept with a warm, local tone.",
-        "category": "frontend",
+        "description": "A website for an Australian family-run electrical and solar business, with service cards, a solar savings calculator, project gallery and quote form. Built for the client in WordPress.",
+        "category": "wordpress",
         "industry": "Industry & Energy",
-        "project_type": "Personal / Own Product Development",
-        "link": "https://html.codeviewport.com/fj-electrical-solar-site/"
+        "project_type": "Freelance/Client Projects",
+        "link": "https://fjelectrical.com.au/"
     },
     {
         "id": 56,

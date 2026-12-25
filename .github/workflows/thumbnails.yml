@@ -1,0 +1,98 @@
+name: Thumbnails
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - portfolio.json
+      - images/**
+      # Thumbnails themselves never start a run. (Pushes made with the default
+      # token do not start workflows either, so there is no loop.)
+      - '!images/**/thumb.webp'
+      - '!images/*-thumb.webp'
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit thumbnails
+  pages: write # request a Pages build
+
+concurrency:
+  group: thumbnails
+
+jobs:
+  thumbnails:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+
+      - run: pip install -r helper/requirements.txt
+
+      - name: Make thumbnails
+        id: make
+        continue-on-error: true # one bad image must not hold back the others
+        run: python helper/make_thumbs.py --by-content
+
+      - name: Commit new or changed thumbnails
+        id: commit
+        run: |
+          git add -- ':(glob)images/**/thumb.webp' ':(glob)images/*-thumb.webp'
+          if git diff --cached --quiet; then
+            echo "No thumbnail changed."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update thumbnails'
+          for try in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          exit 1
+
+      # Pages publishes from the main branch, and a push made with the default
+      # token does not start that build, so ask for it.
+      - name: Request a Pages build
+        if: steps.commit.outputs.pushed == 'true'
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
+      - name: Wait until Pages has published the newest commit
+        run: |
+          for try in $(seq 60); do
+            tip=$(git ls-remote origin refs/heads/main | cut -f1)
+            state=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.commit + " " + .status' || true)
+            echo "main: $tip  Pages: $state"
+            [ "$state" = "$tip built" ] && exit 0
+            sleep 10
+          done
+          echo "::error::Pages did not publish the newest commit within 10 minutes."
+          exit 1
+
+      - name: Rebuild the website
+        env:
+          SITE_DEPLOY_HOOK: ${{ secrets.SITE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$SITE_DEPLOY_HOOK" ]; then
+            echo "SITE_DEPLOY_HOOK is not set, skipping."
+            exit 0
+          fi
+          curl -fsS --retry 3 --max-time 30 -o /dev/null -X POST "$SITE_DEPLOY_HOOK"
+          echo "Website rebuild requested."
+
+      - name: Report failed images
+        if: steps.make.outcome == 'failure'
+        run: |
+          echo "::error::Some thumbnails could not be made. See the 'Make thumbnails' step."
+          exit 1
