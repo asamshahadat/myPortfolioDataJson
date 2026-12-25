@@ -453,11 +453,11 @@
             "https://asamshahadat.github.io/myPortfolioDataJson/images/imaniq/1.png"
         ],
         "title": "Imaniq",
-        "description": "A large online store for faith-inspired toys, companions and gifts for Muslim families, with collections, product pages, a journal and checkout. A front-end e-commerce concept with a soft, playful design.",
-        "category": "frontend",
+        "description": "A WooCommerce store for a UK shop selling Islamic toys and learning gifts, with five collections, product pages, basket, checkout and a journal. Built for the client in WordPress with a custom theme and an easy admin.",
+        "category": "wordpress",
         "industry": "E-commerce",
-        "project_type": "Personal / Own Product Development",
-        "link": "https://html.codeviewport.com/imaniq/"
+        "project_type": "Freelance/Client Projects",
+        "link": "https://imaniq.co.uk/"
     },
     {
         "id": 98,
